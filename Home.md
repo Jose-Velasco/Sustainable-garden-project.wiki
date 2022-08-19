@@ -11,7 +11,7 @@
 ### Installation Links:
 * Oracle Virtual Box (for those using a Mac or Linux/UNIX system): https://www.virtualbox.org/
 * Tutorial on how to install Windows in Virtual Box: https://www.virtualbox.org/manual/ch02.html
-* Google Colab Installation Doc: https://colab.research.google.com/drive/1G3uNeGTuLjXmFxQ8SBFbzw0MQbNVrn8_?usp=sharing
+* Google Colab Doc for project installation: https://colab.research.google.com/drive/1G3uNeGTuLjXmFxQ8SBFbzw0MQbNVrn8_?usp=sharing
 * Docker: https://docs.docker.com/get-started/
 * Alternative Backend: https://github.com/Jose-Velasco/sustainableGardenBackend/tree/dev
 * VS Code: https://code.visualstudio.com/

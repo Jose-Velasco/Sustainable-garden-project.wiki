@@ -1,9 +1,8 @@
 # Welcome to the Sustainable-garden-project wiki!
 ## Please refer to the video below to learn about the project and how to get started. 
-Video: 
+ 
 
 ## Links
-
 ### To understand the technologies used:
 * Angular/Nativescript Video: https://www.youtube.com/watch?v=DcCSq2Y9bow
 * Git/GitHub video: https://www.youtube.com/watch?v=SWYqp7iY_Tc

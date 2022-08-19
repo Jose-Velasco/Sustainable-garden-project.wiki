@@ -22,6 +22,7 @@
   * Material Icons: https://marketplace.visualstudio.com/items?itemName=PKief.material-icon-theme
   * NativeScript: https://marketplace.visualstudio.com/items?itemName=NativeScript.nativescript
 
-## Creating a component doc: https://docs.google.com/document/d/1J_fZ4QXm4bcnyO2F2E7ZZgaOXdn_IdND8riYiHZehoI/edit?usp=sharing
+### Create a component:
+Creating a component doc: https://docs.google.com/document/d/1J_fZ4QXm4bcnyO2F2E7ZZgaOXdn_IdND8riYiHZehoI/edit?usp=sharing
  
 

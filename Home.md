@@ -18,6 +18,6 @@
 * VS Code Extensions:
   * Some extension
 
-### Creating a component doc:
+## Creating a component doc:
  
 

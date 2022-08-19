@@ -7,7 +7,7 @@
 ### To understand the technologies used:
 * Angular/Nativescript Video: https://www.youtube.com/watch?v=DcCSq2Y9bow
 * Git/GitHub video: https://www.youtube.com/watch?v=SWYqp7iY_Tc
-* More Docs Jose complied (Discord message link, make sure you joined Discord!): https://discord.com/channels/766762936059297792/891015600867000410/905617901946540082
+* Useful docs Jose referenced (Discord message link, make sure you joined Discord!): https://discord.com/channels/766762936059297792/891015600867000410/905617901946540082
 
 ### Installation Links:
 * Oracle Virtual Box (for those using a Mac or Linux/UNIX system):
